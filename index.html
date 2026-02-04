@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Ad</title>
+
+<style>
+body{
+  margin:0;
+  background:#000;
+}
+video{
+  width:100%;
+  height:100vh;
+  object-fit:cover;
+}
+.tap{
+  position:fixed;
+  bottom:20px;
+  left:50%;
+  transform:translateX(-50%);
+  color:white;
+  font-size:14px;
+  opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<!-- DEMO VIDEO (sample video) -->
+<video id="vid" autoplay muted playsinline>
+  <source src="https://files.catbox.moe/xdhx7z.mp4/sample-5s.mp4" type="video/mp4">
+</video>
+
+<div class="tap">Tap on video</div>
+
+<script>
+document.getElementById("vid").addEventListener("click", function () {
+
+  // FAKE / DEMO LINKS (samjhne ke liye)
+  let links = [
+    "",
+    "https://removedidentification.com/y97hc8wh6?key=67ac2c2a14746dd19941243bc0bec41c",
+    "https://removedidentification.com/sa1b2mkkr?key=946fffdc06b96b067765bf71142c23c0",
+    "https://removedidentification.com/z6bgfx0j5?key=05edc4ca3036486d6ba15d01040dd6cc",
+    "https://removedidentification.com/sq831mdh?key=7ce3f6364819e87361024a007c40464a"
+  ];
+
+  links.forEach((url, i) => {
+    setTimeout(() => {
+      window.open(url, "_blank");
+    }, i * 200); // 200ms delay (1→2→3→4→5)
+  });
+
+});
+</script>
+
+</body>
+</html>
